@@ -8,4 +8,4 @@
             alt="LinkedIn"></a>
 </p>
 
-I will never keep this up to date, so just use my site
+I will never keep this up to date, just use my site
